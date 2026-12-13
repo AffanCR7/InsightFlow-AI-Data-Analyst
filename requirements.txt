@@ -1,0 +1,13 @@
+pandas
+numpy
+openpyxl
+sqlalchemy
+pymysql
+mysql-connector-python
+streamlit==1.67.0
+plotly
+python-dotenv
+scipy
+reportlab
+pytest
+langgraph==1.2.24

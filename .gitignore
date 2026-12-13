@@ -1,0 +1,40 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Generated reports
+reports/*.csv
+reports/*.pdf
+reports/visualizations/
+
+# Temporary project files
+app_backup.py
+InsightFlow_app_updated.py
+*.log
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local data and generated files
+Data/
+data/
+reports/
+
